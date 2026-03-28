@@ -1,0 +1,19 @@
+#menu{
+    /* display: none; */
+    border: 1px solid black;
+    width: 120px;
+    padding: 0px;
+}
+
+#menu li{
+    list-style: none;
+    padding: 8px;
+}
+li{
+    border: 1px solid gray;
+    margin: 2px;
+}
+
+.active{
+    background-color: lightgray;
+}

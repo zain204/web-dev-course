@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+     .parent{
+        height: 400px;
+        width: 390px;
+        /* background-color: rgb(39, 56, 56); */
+        
+     }
+     .child{
+        height: 200px;
+        width: 50%;
+        background-color: aquamarine;
+        margin: 20px auto;
+        font-size: 2em;
+     }
+
+     @media (max-width : 334px)  {
+        .child{
+            background-color: black;
+        }
+     }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child">hello</div>
+    </div>
+</body>
+</html>

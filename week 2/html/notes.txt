@@ -1,0 +1,93 @@
+html notes
+
+heading tags
+h1,h2,h3,h4,h5,h6
+
+anchor tags
+attributes => href it tell where to go 
+target => this tell where the link will open
+
+break tag => to break ine next content on next line 
+
+hr tag => to make line horizontally
+
+bold => to make text bold
+
+strong tag => to make text bold , and it also tell the browser text is important
+
+italic => just make text italic
+
+emphasized => make text italic and also add extra meaning to the text 
+
+small => it make text smaller than other
+
+del => it is used to overline text
+
+mark => use to highlight text
+
+style attribute => is used to add inline styling
+
+style tag => used to add css in head tag
+
+q tag => is used to ad quotes
+
+blockquotes => is used for large quotes
+
+abbrevation => show text on hover
+
+address => used to add address information
+
+cite => used to add citation that where this text came from 
+
+
+
+
+********** links and images with maps **********
+
+images => 
+we use 
+
+picture tag => 
+inside picture tag we use source tag and img tag 
+
+this is used to show image on specific size device like in source we add screen size to image is only 
+show on this device 
+
+example :-
+
+<picture>
+  <source srcset="image-small.jpg" media="(max-width: 600px)">
+  <source srcset="image-medium.jpg" media="(max-width: 1200px)">
+  <img src="image-large.jpg" alt="A beautiful scenery">
+</picture>
+
+map tag => is used to add clickable areas in image 
+
+iframe => is used to imbed another page inside your website 
+
+forms => is used to collect user input 
+action => where the form data will send
+method => how data is send like get post 
+autocomplete => enable or disable 
+
+
+input methods => 
+radio
+button
+
+
+labels => use for focus on its field
+accept-charset => which type of text allowed in form like english,urdu
+
+
+ARIA => accessible rich internet application
+by using aria we can make custom things like converting div into button 
+
+
+tabindex => is used to focus the elements by using tab key from keyboard and  it is work from low to high value and -1 mean not any value 
+
+
+
+
+
+

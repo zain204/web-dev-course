@@ -1,0 +1,14 @@
+closure and lexial scope
+
+closure => remember the value from its outer scope like local scope remember value of its global scope
+
+iife => immediately invoked function expression in this the function is work like variable like we dont 
+need to call function its automatically invoked when code runs 
+- it avoid polluting the global scope 
+- iife code runs only one and on every render
+- we dont need to store it in a variable 
+
+
+synchroneous programming => means each line wait for its execution until previous line can execute
+
+asynchroneous programming =>means code not wait for delays 

@@ -1,0 +1,43 @@
+.container{
+    display: grid;
+    border: 2px solid blue;
+    grid-template-columns: repeat(4, minmax(200px,1fr));
+    grid-gap: 20px;
+    grid-auto-columns: minmax(100px,auto);
+    grid-auto-rows: minmax(50px,auto);
+}
+.item{
+    /* height: 100px; */
+    /* width: 100px; */
+    border: 2px solid black;
+    background-color: aqua;
+}
+#item1{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-gap: 5px;
+    grid-column-start: 1 ;
+    grid-column-end: 3 ;
+    grid-row-start: 1;
+    grid-row-end:3 ;
+}
+/* #item2{
+    grid-column-start: 1;
+    grid-column-end: 1;
+    grid-row-start: 1;
+    grid-row-end:2 ;
+} */
+.inside-items{
+   background-color: yellow;
+    
+    border: 2px solid black;
+}
+
+/* grid column start and grid column end => they tells that from where the item starts and where item ends 
+like if grid-column-start : 2 then it start from column line 2  */
+
+
+/* grid template columns => tells tel size of columns */
+/* grid template rows => tells tel size of rows */
+
+/* 1fr => divide into equal fractions */

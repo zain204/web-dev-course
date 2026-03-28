@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    justify-content: center;
+    /* align-items: center; */
+    align-content: center;
+    row-gap: 20px;
+    column-gap: 10px;
+    height: 100vh;
+    border: 2px solid gray;
+    /* gap: 20px; */
+}
+.item{
+    flex-grow: 1;
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    border: 2px solid black;
+}
+#item1{
+    flex-grow: 1;
+    flex-shrink: 2;
+}
+#item2{}
+#item3{}
+#item4{}
+#item5{}
+#item6{}
+
+
+
+/* align item control particular item in content  */
+/* align content control the whole row or column in content */
+
+/* particular item properties => flex grow , flex shrink ,align-self */

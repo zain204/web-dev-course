@@ -1,0 +1,35 @@
+dom selectors =>  multiple ways to select dom elements in js 
+
+getElementById => can acces element by id name 
+also have properties 
+.id to select only id instead of selecting whole dom element
+.className => return class name od element
+.tagName => return tagname of element
+.getAttribute => return which attribute we are using of element like id and class attribute 
+.setAttribute => we can set attribut like id and class from js ('class','heading') but after adding new classes previous one gone 
+.classList => is used to add class with remain previous classes
+.textContent => return the inner content of element all content
+.innertext => return the innerText of element not show the hidden text
+innerHtml => return the content with html tag
+
+
+
+QuerySelector => return the first elemnt matching the name
+(p:firstChild) => select first child  
+
+QuerySelector => return all matching elements
+
+.children => give all children of parent 
+
+create element => we can create element in js using append child 
+createTextNode => to add text in text element
+appendChild => to add child node in classList
+modify Element => we use ReplaceWith to chANGE THE INNER CONTENT
+.remove => used to delete child from classList
+
+properties of createElement => 
+.prepend => add at start
+.appendChild => add element at end
+.before => add child before element
+.after => add child after element
+.insertBefore => specific position

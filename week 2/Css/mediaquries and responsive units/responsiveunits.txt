@@ -1,0 +1,48 @@
+responsive units 
+
+em => 1em = full parent size 
+rem => 1 rem is eqqual to the size of root 
+width => if 50% means half width of parent
+
+vh and vw are viewport width and height => they work according to browser not parent
+
+
+vmin => is smaller size of view port e.g if width is 100px and height is 200 px so vmin is work according to width 
+
+and opposite for vmax
+
+
+css media Quries => 
+
+animation properties =>
+animation name => name of animation
+animation duration => in how much time animation perform
+animation timing function => control speed of animation
+animation iteration => how many time animation runs 
+
+pseudo-classes => target state and condition of an element
+:link => for links 
+:visited => change if link visited
+:hover => on mouse hover
+:focus => on input focus
+:first child => to access first child
+:last child => to access last child
+:nth child => to access any particular child
+
+pseudo elements => used to change the particular part of element 
+start with double colon ::
+::first letter => access first letter of element
+::before => add content before element and this content is not added in dom
+::after => add content after element and this content is not added in dom
+
+
+
+position properties => 
+
+by default position is static
+
+z-index => works with the position property highest value is on top
+
+relative => element move according to its own position not effect position of others
+absolute => works according to the nearest parent position value id not any position in its parent then it work according to roots
+and it is work according to its parent not siblings

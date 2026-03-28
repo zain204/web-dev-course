@@ -1,0 +1,19 @@
+dom tree TRAVERSAL
+
+properties 
+
+diff between child node and children 
+childnode => return everything in tree like spaces elements 
+children => it return only elements
+
+first element child => return 1st child element 
+lastElementChild => return last child element
+.childElementCount => return number of childs
+.nodeName => return name of element
+.nodeType => 
+1 for element
+2 for attribut
+3 for Text Node 
+8 for comment
+9 for document
+10 for docType

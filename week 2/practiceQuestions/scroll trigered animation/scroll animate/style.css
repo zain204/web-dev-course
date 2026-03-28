@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #1abc9a;
+    color: #fff;
+    font-size: 2rem;
+}
+.content{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+.card{
+    width: 80%;
+    max-width: 500px;
+    background-color: aquamarine;
+    padding: 40px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all 1s ease ;
+}
+
+.card.show{
+    opacity: 1;
+    transform: translateX(0);
+}

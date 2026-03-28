@@ -1,0 +1,10 @@
+commands 
+
+pwd => present working directory
+
+git config --global user.email " "
+git config --global user.name " "
+
+
+git flow :
+

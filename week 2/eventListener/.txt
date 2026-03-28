@@ -1,0 +1,13 @@
+bubbling in eventslistener => means if there are elements in nested form like div inside diva and in child 
+div there is another child div if we apply event in inner shild this event also appliedon its parents this
+is called bubbling
+
+we use e.stopPropogation to avoid bubbling
+
+************ form events in js ************
+
+input event => when we type something in input field
+change event => works when we change value of input field and click outside the input field
+focus input => when we focus on input then it works 
+blur event => if we click outside the input this is blur event 
+submit event => form has default submit event 

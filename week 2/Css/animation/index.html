@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 80vh;
+            width: 80vw;
+            background-color: green;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            text-align: center;
+            background-color: red;
+            border-radius: 50%;
+            animation: first 3s ease-out infinite alternate backwards,second 5s ease infinite alternate;
+            /* transition: width 2s,height 4s,border-radius 4s,background-color 3s; */
+        }
+        /* .box:hover{
+            width: 500px;
+            height: 400px;
+            border-radius: 0px;
+            background-color: aqua;
+            transform: translateX(-10px);
+        } */
+        @keyframes first{
+            from{
+                background: red;
+            }
+            to{
+                transform: translateX(400px);
+                background: pink;
+            }
+        }
+        @keyframes second{
+            0%{
+                transform: rotate(0deg);
+            }
+            50%{
+                transform: translate(200px) rotate(180deg);
+            }
+            100%{
+                transform: translate(400px) rotate(360deg);
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">hello</div>
+    </div>
+</body>
+</html>

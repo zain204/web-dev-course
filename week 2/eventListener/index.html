@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .root{
+            width: 80vw;
+            height: 20vh;
+            background-color: aqua;
+        }
+        .parent{
+            width: 80%;
+            height: 80%;
+            margin: auto auto;
+            background-color: pink;
+        }
+        .child{
+            width: 80%;
+            height: 80%;
+            margin: auto auto;
+            background-color: green; 
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <p>change content</p>
+    <button class="btn">
+        click me to change content
+    </button>
+
+    <div class="root">
+        <div class="parent">
+            <div class="child">click me </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+<script>
+    document.querySelector('.root').addEventListener('click',(e)=>{
+        e.stopPropagation()
+        alert('root is clicked')
+    })
+    document.querySelector('.parent').addEventListener('click',(e)=>{
+        e.stopPropagation()
+        alert('parent is clicked')
+    })
+    document.querySelector('.child').addEventListener('click',(e)=>{
+        e.stopPropagation()
+        alert('child is clicked')
+    })
+</script>
+</html>

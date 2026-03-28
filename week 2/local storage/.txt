@@ -1,0 +1,9 @@
+local storage => it store data in browser and after page reload data will not deleted
+
+Method	Description	Example
+localStorage.setItem(key, value) =>	Store data	localStorage.setItem('username', 'Zain');
+localStorage.getItem(key) =>	Retrieve data	let name = localStorage.getItem('username');
+localStorage.removeItem(key) =>	Remove specific data	localStorage.removeItem('username');
+localStorage.clear() =>	Remove all data	localStorage.clear();
+localStorage.key(index) =>  	Get key name by index	localStorage.key(0);
+localStorage.length =>   	Number of items stored	console.log(localStorage.length);

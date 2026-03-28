@@ -1,0 +1,6 @@
+.output::after{
+    content: ' welcome';
+}
+.output::before{
+    content: 'hey ';
+}
